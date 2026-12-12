@@ -1,0 +1,11 @@
+{
+  "version": "3.4.121",
+  "minimum_chrome_version": "116",
+  "release_date": "2026-12-12T00:37:59.268Z",
+  "changelog": [
+    "Schedule: if the address is in one area (say Tucson) and you are looking at another area's times, any time with no rep in the address's own area is outlined in red and reads \"no Tucson rep\". Check before you book it.",
+    "Reports: a pasted line that did not get filled in now shows in a red box, and the day cannot read complete until it is sorted.",
+    "Reports: a new \"Run record\" fold lists what each Assign run did, job by job, with a Copy button."
+  ],
+  "download_url": "https://arizona-roofers.github.io/roofr-assist-releases/crx/roofr-assist-3.4.121.crx"
+}
