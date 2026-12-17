@@ -1,0 +1,11 @@
+{
+  "version": "3.4.127",
+  "minimum_chrome_version": "116",
+  "release_date": "2026-12-16T22:26:17.058Z",
+  "changelog": [
+    "Today tab: fixed the \"can't open the Agents page\" note. If you can open Agents in the War Room, your bookings now show here too.",
+    "Today tab: a big \"See appointments\" bar under each name opens that person's appointments.",
+    "War Room > Lead Center > Quality control: the green Call button opens the Auto-Dialer and places the call for you. Save the answers in the War Room. These calls don't change the lead sheet and have no wrap-up box."
+  ],
+  "download_url": "https://arizona-roofers.github.io/roofr-assist-releases/crx/roofr-assist-3.4.127.crx"
+}
