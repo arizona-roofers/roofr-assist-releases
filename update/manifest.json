@@ -1,0 +1,12 @@
+{
+  "version": "3.4.140",
+  "minimum_chrome_version": "116",
+  "release_date": "2026-12-30T16:31:20.982Z",
+  "changelog": [
+    "Calls: set a result without calling. Open a lead on the call list, or use the lead on Next up, and press “Set a result, no call”. It has the same results and reasons as after a call. Nobody is called.",
+    "Calls: an existing customer gets the customer’s own five results there too, with “What was it about?” or “Did you book it?”.",
+    "Calls: no try is counted when you set a result without calling, except one for No answer and Left voicemail. Pick those when you reached out another way, like a text.",
+    "Calls: after you save, a green line says “Saved · no call placed”. Press Change on it if you picked the wrong result."
+  ],
+  "download_url": "https://arizona-roofers.github.io/roofr-assist-releases/crx/roofr-assist-3.4.140.crx"
+}
